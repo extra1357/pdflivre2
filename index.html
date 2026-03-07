@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="IMlTTXsJ-HJM99z_c8YuxUeYbaktEhd0by8lKEuzszY" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PDFlivre — Editor de PDF Online Grátis | Edite, Assine e Baixe Sem Pagar | STR Software</title>
 <!-- ===== SCHEMA: SoftwareApplication (mais específico para apps) ===== -->
@@ -1425,6 +1426,7 @@ padding:20px;
 }
 </style>
 
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 </head>
 <body>
 
@@ -1985,8 +1987,9 @@ annCanvas.addEventListener('mousedown', e => {
     const div = document.createElement('div');
     div.className = 'text-overlay';
     div.contentEditable = 'true';
-    div.style.left = x + 'px';
-    div.style.top = y + 'px';
+    // Compensate for padding (6px) + border (2px) so text aligns exactly where clicked
+    div.style.left = (x - 12) + 'px';
+    div.style.top = (y - 8) + 'px';
     div.style.fontSize = fontSize + 'px';
     div.style.color = color;
     div.style.zIndex = 20;
@@ -2510,7 +2513,7 @@ async function downloadPDF() {
           offCtx.save();
           offCtx.font = `${fontSize * (2)}px sans-serif`;
           offCtx.fillStyle = ov.style.color || '#000';
-          offCtx.fillText(ov.textContent.replace('×','').trim(), x*2, y*2 + fontSize*2);
+          offCtx.fillText(ov.textContent.replace('×','').trim(), (x + 12)*2, (y + 8)*2 + fontSize*2);
           offCtx.restore();
         }
       }
@@ -3183,7 +3186,7 @@ window.addEventListener('resize', () => {
 
 <section class="seo-content">
 
-<h1>Editor de PDF Online Grátis</h1>
+<h1 id="como-editar">Editor de PDF Online Grátis</h1>
 <p>
 O PDFlivre é um editor de PDF online gratuito desenvolvido pela STR Software que permite editar, assinar, destacar, inserir texto e imagens em arquivos PDF diretamente no navegador. Todo o processamento acontece localmente no seu dispositivo — nenhum arquivo é enviado para servidores, garantindo total privacidade e segurança dos seus documentos.
 </p>
@@ -3197,11 +3200,11 @@ O PDFlivre é um editor de PDF online gratuito desenvolvido pela STR Software qu
   <li>Clique em "Baixar PDF" para salvar o arquivo editado gratuitamente.</li>
 </ol>
 
-<h2>Como assinar PDF</h2>
+<h2 id="como-assinar">Como assinar PDF</h2>
 <p>
 Assinar documentos PDF online nunca foi tão fácil. Com o PDFlivre, você desenha sua assinatura diretamente no navegador usando o mouse ou o dedo (em touch screens), posiciona onde desejar e baixa o PDF assinado em segundos. Não é necessário criar conta, instalar programa ou pagar nada.
 </p>
-<p>Acesse a ferramenta: <a href="/assinar-pdf">Assinar PDF online</a></p>
+<p>Acesse a ferramenta: <a href="/#como-assinar">Assinar PDF online</a></p>
 
 <h2>Como inserir texto em PDF</h2>
 <p>
@@ -3213,14 +3216,14 @@ Para adicionar texto a um PDF, selecione a ferramenta "Texto" na barra de ferram
 Com o PDFlivre você pode inserir imagens (JPG, PNG, WEBP) em qualquer página do PDF. Clique no botão "Imagem" no painel direito, escolha o arquivo do seu dispositivo e posicione a imagem no local desejado. Redimensione arrastando as bordas da imagem inserida.
 </p>
 
-<h2>Ferramentas de PDF gratuitas</h2>
+<h2 id="ferramentas">Ferramentas de PDF gratuitas</h2>
 <p>O PDFlivre oferece um conjunto completo de ferramentas online gratuitas para trabalhar com seus arquivos PDF, tudo sem precisar instalar nada:</p>
 <ul>
-  <li><a href="/editar-pdf"><strong>Editar PDF</strong></a> — Adicione texto, desenhos, formas e imagens em qualquer PDF.</li>
-  <li><a href="/assinar-pdf"><strong>Assinar PDF</strong></a> — Desenhe ou carregue sua assinatura e aplique no documento.</li>
-  <li><a href="/comprimir-pdf"><strong>Comprimir PDF</strong></a> — Reduza o tamanho do arquivo PDF sem perder qualidade visual.</li>
-  <li><a href="/juntar-pdf"><strong>Juntar PDF</strong></a> — Una dois ou mais arquivos PDF em um único documento.</li>
-  <li><a href="/pdf-para-word"><strong>PDF para Word</strong></a> — Converta PDF em documento Word editável (.docx).</li>
+  <li><a href="/#como-editar"><strong>Editar PDF</strong></a> — Adicione texto, desenhos, formas e imagens em qualquer PDF.</li>
+  <li><a href="/#como-assinar"><strong>Assinar PDF</strong></a> — Desenhe ou carregue sua assinatura e aplique no documento.</li>
+  <li><a href="/#ferramentas"><strong>Comprimir PDF</strong></a> — Reduza o tamanho do arquivo PDF sem perder qualidade visual.</li>
+  <li><a href="/#ferramentas"><strong>Juntar PDF</strong></a> — Una dois ou mais arquivos PDF em um único documento.</li>
+  <li><a href="/#ferramentas"><strong>PDF para Word</strong></a> — Converta PDF em documento Word editável (.docx).</li>
 </ul>
 
 <h2>Perguntas frequentes (FAQ)</h2>

@@ -1,0 +1,19 @@
+{
+  "passed": 12,
+  "checks": [
+    "real PDF.js load: two pages",
+    "multiline text survives page navigation; original searchable text and page sizes preserved",
+    "image is embedded in exported PDF",
+    "zoom redraws annotations",
+    "rotation preserved in export",
+    "preview uses generated PDF including current edits",
+    "drawn signature included in output",
+    "new document clears history and annotations",
+    "eraser changes model persistently; undo restores annotation",
+    "safe filenames, file reordering and real PDF merge",
+    "mobile touch inserts and exports text",
+    "no browser runtime errors or third-party requests"
+  ],
+  "errors": [],
+  "externalRequests": []
+}
